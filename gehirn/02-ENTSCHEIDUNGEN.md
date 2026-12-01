@@ -69,3 +69,5 @@ Die KI darf Vorschläge für Genres, Märkte, Sprachen, Altersgruppen, Formate, 
 ## 01.12.2026 – Informationssammlung zur Produktwahl
 
 Die aktuelle Phase erfasst vorhandene Abläufe für PDF-Downloads, EPUB-E-Books und Druckbücher. [Der Recherchebericht](../research/2026-12-01-ki-buecher-workflows.md) hält auswertbare Tutorial-Stellen, Werkzeugvergleiche und offizielle Plattformregeln fest. Produkt, Plattform und Werkzeugauswahl bleiben offen, bis Nutzerbedarf und vorhandene Angebote für konkrete Buchideen verglichen sind.
+
+Für die vertiefte Recherche zählen nachvollziehbare Zwischenstände und ein tatsächlich erreichbares Buchergebnis. [Praxisbeispiele](../research/2026-12-01-buchbeispiele-und-ki-praxis.md) dokumentiert u. a. den Weg vom Romanbriefing zum EPUB und vom Bilderbuch-Storyboard zum Druckfoto oder fertigen PDF.

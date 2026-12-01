@@ -4,6 +4,8 @@
 
 Die Recherche stützt sich auf 14 direkt abgerufene YouTube-Untertitel, offizielle Plattform- und Tool-Dokumentation sowie die Projektquellen ausgewählter Open-Source-Werkzeuge. Die Video-Zeitmarken führen zu den relevanten Stellen. Produktfunktionen entsprechen der Dokumentation der Anbieter. Eigene Tool-Benchmarks, Käuferfeedback und Nachfragevalidierung stehen aus.
 
+Vertiefung für den Einstieg mit acht geprüften Buchbeispielen, sichtbaren Zwischenschritten und zwölf weiteren Tutorial-Transkripten. [Wie Bücher mit KI entstehen](2026-12-01-buchbeispiele-und-ki-praxis.md)
+
 ## Kurzbefund
 
 - **PDF-Download:** Für Rätsel, Arbeitsblätter und Printables hält ein festes Seitenlayout Raster, Freiflächen und Seitenumbrüche stabil. `Ai-books` bringt bereits mathematische Rätselprüfung und reproduzierbaren Satz mit. Für eine Verkaufsentscheidung wären ein konkreter Nutzerbedarf, ein eigenständiges Produkt und eine Prüfung des heruntergeladenen Pakets die nächsten Belege. [Canva-Dateiformate](https://www.canva.com/help/download-file-types/) · [Etsy Digital Listings](https://help.etsy.com/hc/en-us/articles/115015628347-How-to-Manage-Your-Digital-Listings)
@@ -74,3 +76,4 @@ Offene Fragen je Buchart: Bei Rätseln zählen Eindeutigkeit, Mehrwert und Lesba
 1. Vergleich entlang eines konkreten Leserbedürfnisses. Mögliche Kandidaten sind ein ausdruckbares Übungsbuch, ein textlastiger Mini-Ratgeber oder ein illustriertes Kinderbuch. Konkretes Ergebnis für Käufer, Beispiele im Markt und Vertriebskanal pro Kandidat erfassen.
 2. Nachfragesignale vor einer Buchentscheidung zusammenführen. Händlerstichproben zeigen verfügbare Produkte und verlangte Preise. Die vorhandenen Berichte zu Katalog und Händlerangeboten sind Ausgangsdaten. [Händlerrecherche](2026-10-23-retailer-market-de.md) · [Katalogrecherche](2026-10-22-live-catalog-de.md)
 3. Sobald ein Kandidat ausgewählt ist, ein kleines, repräsentatives Kapitel oder einige echte Buchseiten zwischen zwei geeigneten Werkzeugen vergleichen. Zeit bis zum Export, Korrekturmöglichkeiten, Nutzbarkeit auf dem Zielgerät oder Ausdruck und kommerzielle Rechte dokumentieren.
+

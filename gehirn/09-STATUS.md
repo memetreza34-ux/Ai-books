@@ -94,3 +94,4 @@
 ## 01.12.2026 – Recherche vor der Produktwahl
 - [Recherche zu KI-Büchern und digitalem Vertrieb](../research/2026-12-01-ki-buecher-workflows.md) mit 14 ausgewerteten Tutorial-Transkripten, Open-Source-Werkzeugen, Skills und Agenten sowie Plattform-Primärquellen.
 - Offene Entscheidungen: Buchart, Zielgruppe, Nachfrage, geeigneter Vertriebskanal und konkreter Produktionsablauf.
+- [Praxisvertiefung zur Buchentstehung](../research/2026-12-01-buchbeispiele-und-ki-praxis.md): acht konkrete Buchbeispiele in PDF, EPUB oder als öffentliche Buchansicht geprüft. Zwölf weitere YouTube-Transkripte bringen die Gesamtsumme auf 26. Die Prüfung umfasst sichtbare Ergebnisse und dokumentierte Schritte für Roman, Ratgeber, Kinderbuch und Rätsel.
