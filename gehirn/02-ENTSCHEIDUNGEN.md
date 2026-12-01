@@ -65,3 +65,7 @@ Die KI darf Vorschläge für Genres, Märkte, Sprachen, Altersgruppen, Formate, 
 - Warum: billige, generische Bild- und Schriftgestaltung soll durch nachvollziehbare visuelle Entscheidungen ersetzt werden.
 - Innenlayout wurde typografisch vereinheitlicht; Layoutlogik ist nicht Teil des Sudoku-Solvers.
 - Alle Alternativen müssen in der gleichen Druckgröße getestet werden und `HOLD` / ENTWURF tragen; Entscheidung über Autor-/Imprintnamen und Veröffentlichung bleibt beim Eigentümer.
+
+## 01.12.2026 – Informationssammlung zur Produktwahl
+
+Die aktuelle Phase erfasst vorhandene Abläufe für PDF-Downloads, EPUB-E-Books und Druckbücher. [Der Recherchebericht](../research/2026-12-01-ki-buecher-workflows.md) hält auswertbare Tutorial-Stellen, Werkzeugvergleiche und offizielle Plattformregeln fest. Produkt, Plattform und Werkzeugauswahl bleiben offen, bis Nutzerbedarf und vorhandene Angebote für konkrete Buchideen verglichen sind.

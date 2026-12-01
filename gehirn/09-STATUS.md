@@ -1,6 +1,6 @@
 # Aktueller Projektstatus
 
-**Stand: 2026-10-23; erster vollständiger 120-Sudoku-Buchentwurf produziert. Kommerziell HOLD.**
+**Stand: 2026-12-01. Recherche zu KI-Büchern und digitalem Verkauf dokumentiert. Kommerzieller Status: HOLD.**
 
 ## Neu: Live-Katalogrecherche (Phase P3, Teil 1)
 - Offizielle Katalog-APIs Open Library + Apple Books, maximal drei Themen pro Lauf, Quellenzeitstempel, Hash, Cache, Drosselung und sicheres Fehlermanagement.
@@ -90,3 +90,7 @@
 - Noir-Cover nach zweiter Sichtung korrigiert: klein skaliertes Sudoku-Zahlenmotiv ersetzt durch abstraktes 9×9-Raster; das Layout ist jetzt eigenständig typografisch.
 - Gerenderter Vergleich unter `previews/cover-comparison.png`; die drei vollständigen Umschlag-PDFs liegen im Actions-Artefakt des 120-Sudoku-Piloten.
 - Abschluss erst nach grüner vollständiger CI der letzten Regression und erneutem PDF-Build; keine KDP-Freigabe.
+
+## 01.12.2026 – Recherche vor der Produktwahl
+- [Recherche zu KI-Büchern und digitalem Vertrieb](../research/2026-12-01-ki-buecher-workflows.md) mit 14 ausgewerteten Tutorial-Transkripten, Open-Source-Werkzeugen, Skills und Agenten sowie Plattform-Primärquellen.
+- Offene Entscheidungen: Buchart, Zielgruppe, Nachfrage, geeigneter Vertriebskanal und konkreter Produktionsablauf.
