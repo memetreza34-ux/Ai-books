@@ -1,6 +1,6 @@
 # Agenten-Einstieg (kurz, verbindlich)
 
-**Mission:** Ai-books ist eine eigene, langfristig erweiterbare KI-gestützte Produktionsumgebung für verkaufbare, hochwertige Bücher. Keine zusätzliche SaaS-App; kein weiteres Repository. Fokus zunächst Amazon KDP, später sinnvolle weitere Plattformen.
+**Mission:** Ai-books ist eine eigene, langfristig erweiterbare KI-gestützte Produktionsumgebung für verkaufbare, hochwertige Bücher. Keine zusätzliche SaaS-App; kein weiteres Repository. Die Buchprojekte können digitale Downloads, E-Books oder Druckbücher sein. Format und Vertriebsweg ergeben sich aus dem jeweiligen Briefing und den verfügbaren Marktbelegen.
 
 **Verpflichtend lesen:** diese Datei, 09-STATUS.md, AGENTS.md. Bei neuen Funktionen nur das passende Bereichsdokument lesen. Nicht bei jeder Sitzung das gesamte Gehirn erneut in den Modellkontext laden.
 
@@ -14,11 +14,12 @@
 - Mehrere Sprachen, Altersgruppen, Pseudonyme und Vertriebskanäle später modular.
 - Qualität messbar durch harte Prüfungen plus explizite menschliche Endkontrolle.
 
-## Navigationskarte
+## Navigation
+- [Aktives Buch und nächste Arbeit](09-STATUS.md) · [Buchprojekte](../projects/README.md) · [Recherche](../research/README.md)
 - 01 Vision & Geldmodell; 02 Entscheidungen; 03 Architektur; 04 Bucharten
 - 05 Agenten & Token; 06 Qualitäts-Gates; 07 Design; 08 Publishing
 - 09 Live-Status; 10 Fehler & Lessons; 11 Roadmap; 12 Wirtschaftlichkeit
-- 13 Datenschutz, Recht & EU; 14 Buchproduktionsablauf; bucharten/* Einzelregeln
+- 13 Datenschutz, Recht & EU; 14 Buchproduktionsablauf; `booktypes/` Einzelregeln
 
 ## Arbeitsablauf bei jeder Aufgabe
 1. Bedarf und Ist-Zustand untersuchen; keine Doppelentwicklung.

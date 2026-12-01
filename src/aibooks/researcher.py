@@ -1,6 +1,6 @@
 """Low-volume, evidence-first live bibliographic research.
 
-Only official Open Library / Google Books catalog endpoints. No web scraping,
+Only official Open Library / Apple Books catalog endpoints. No web scraping,
 sales estimation, AI-token spending, account access, or publication.
 """
 from __future__ import annotations

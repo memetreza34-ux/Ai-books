@@ -1,5 +1,9 @@
 # Roadmap mit überprüfbaren Meilensteinen
 
+## Aktueller Fokus
+
+Das [Übungsheft zum Ohmschen Gesetz](../projects/ohmsches-gesetz-uebungsheft-de/README.md) ist im Briefing. Eine kleine Probe und Marktbelege sind die nächsten Arbeitspunkte. [Projektstatus](09-STATUS.md)
+
 ## P0: Richtige Ausgangsbasis
 Gehirn/Agentenregeln, Projektstruktur, saubere Abhängigkeiten, Tests, CI. Akzeptanz: Dokumente auffindbar, Setup nachvollziehbar.
 

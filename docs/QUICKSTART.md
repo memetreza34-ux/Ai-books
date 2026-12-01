@@ -1,32 +1,30 @@
-# Schnellstart: macOS, Antigravity, Claude Code, Codex
+# Technischer Schnellstart auf macOS
 
-```bash
+Voraussetzung ist Python 3.11 oder neuer.
+
+```sh
 git clone https://github.com/memetreza34-ux/Ai-books.git
 cd Ai-books
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e '.[dev,preview]'
 python -m pytest
+```
+
+## Sudoku-Beispiel bauen
+
+```sh
 aibooks sudoku --title "Sudoku Testband" --count 28 --clues 38 --paper white --seed 20261022 --previews --out output/sudoku-test
 ```
 
-### Ergebnis
-- `interior-DRAFT.pdf`: 8.5×11 Zoll Innen-PDF, ohne Beschnitt.
-- `cover-WRAP-DRAFT.pdf`: Vorderseite, Rücken und Rückseite, mit 0.125 Zoll Cover-Beschnitt. Covergröße aus realer Seitenzahl und Papierprofil.
-- `puzzles-and-solutions.json`: überprüfte Aufgaben.
-- `quality-report.json`: automatische Checks plus offene Pflichten.
-- `manifest.json`: Parameter, Hashwerte, Buchstatus.
-- `previews/contact-sheet-*.png`: optional jede Seite als Kontrollbogen.
+Der Lauf schreibt Innen-PDF, Umschlagentwurf, Aufgaben und Lösungen, Prüfbericht, Manifest und Vorschauen. Das Innenformat beträgt 8,5 × 11 Zoll. Wähle pro Lauf einen neuen oder leeren Ausgabeordner. Die Inhalte unter `output/` sind Git-ignoriert. [Druckprüfung](PRINT-PREFLIGHT.md) · [Vollständiger Sudoku-Pilot](../projects/pilot-grossdruck-sudoku-120-de/README.md)
 
-### Forschungsbewertung (nur vorhandene Belege)
-```bash
-aibooks evaluate --input examples/opportunities-example.json --out output/research-example.json
-```
-Das Beispiel verwendet **KEINE echten Marktbelege** und bleibt auf `HOLD`. Die Software führt noch keine automatische Live-Recherche durch; Quellennachweise müssen geprüft und dokumentiert sein.
+## Recherche ausführen
 
-### Grenzen
-Keine Überschreibung bestehender Ergebnisse; keine KDP-Veröffentlichung, kein Ad-Spend, keine Nutzung von API-Keys. Behandle alle PDFs bis zur manuellen Freigabe als interne **Entwürfe**.
+| Zweck | Aufruf und Erläuterung |
+| --- | --- |
+| Ideen anhand vorhandener Belege bewerten | `aibooks evaluate --input examples/opportunities-example.json --out output/research-example.json` · Die Beispieldaten sind synthetisch. [Bewertung](OPPORTUNITY-RESEARCH.md) |
+| Öffentliche Buchkataloge abfragen | `aibooks research --input examples/research-niches.json --out output/research-live.json` · Der Befehl ruft Open Library und Apple Books ab. [Katalogrecherche](LIVE-RESEARCH.md) |
+| Datierte Händlerangebote und Druckszenarien auswerten | `aibooks market --input examples/retailer-observations-de.json --out output/market-review.json` · Die Berechnung verwendet die angegebenen Angebotsdaten. [Händlerauswertung](MARKET-REVIEW.md) |
 
-Vor Veröffentlichung offizielle KDP-Seiten und den KDP Cover Calculator/Previewer prüfen. Näheres: [PRINT-PREFLIGHT](PRINT-PREFLIGHT.md).
-
-KI-Agenten lesen `AGENTS.md` → `gehirn/00-START-HIER.md` → `gehirn/09-STATUS.md`.
+[Agenten-Einstieg](../gehirn/00-START-HIER.md) · [Aktueller Projektstatus](../gehirn/09-STATUS.md)
